@@ -37,6 +37,27 @@ In Sections 3.1–3.3 (pp. 3–4), one external duration becomes 15 sine/cosine 
 
 ## Citing a result · 引用具体结果
 
-**wdlpiaoyi.** *Clock Injection — Updating External State During Generation While Isolating the Persistent Cache.* Technical report, Rounds 1–11. Specify the panel, arm and denominator. Identify the snapshot using the SHA-256 digest of its `SHA256SUMS` file. No version number or DOI has been assigned to this snapshot. [Rights and attribution](RIGHTS.md).
+**wdlpiaoyi** (2026). *Clock Injection — Updating External State During Generation While Isolating the Persistent Cache*. Technical report, Rounds 1–11. Zenodo. [DOI 10.5281/zenodo.25783780](https://doi.org/10.5281/zenodo.25783780).
 
-建议引用为 wdlpiaoyi，《Clock Injection｜生成中的外部状态更新与持久缓存隔离》，第一至十一轮技术报告。请写明实验组、分母及所用清单摘要。文献中的 DOI 归对应原作。
+Use this edition DOI for the December 30, 2026 report and offline evidence package. The ZIP preserves commit [3d61e6d](https://github.com/wdlpiaoyi/clock-injection-study/tree/3d61e6d67cf451829db564515e786d2aaec04184), before the GitHub citation and disclosure update. Specify the panel, arm and denominator when citing a result. The [all-versions DOI](https://doi.org/10.5281/zenodo.25783779) points to the latest edition.
+
+**wdlpiaoyi**（2026）。《Clock Injection｜生成中的外部状态更新与持久缓存隔离》。第一至十一轮技术报告。Zenodo。[DOI 10.5281/zenodo.25783780](https://doi.org/10.5281/zenodo.25783780)。
+
+引用 2026 年 12 月 30 日存档的报告和复算包时，请使用上方版本 DOI，并写明题卷、实验组和分母。存档 ZIP 对应 GitHub 补充引用和分工说明前的提交 [3d61e6d](https://github.com/wdlpiaoyi/clock-injection-study/tree/3d61e6d67cf451829db564515e786d2aaec04184)。全版本 DOI [10.5281/zenodo.25783779](https://doi.org/10.5281/zenodo.25783779) 始终指向最新版。
+
+## BibTeX
+
+```bibtex
+@techreport{wdlpiaoyi2026clock,
+  author      = {{wdlpiaoyi}},
+  title       = {{Clock Injection} — Updating External State During Generation While Isolating the Persistent Cache},
+  institution = {Zenodo},
+  year        = {2026},
+  month       = dec,
+  type        = {Technical report},
+  doi         = {10.5281/zenodo.25783780},
+  url         = {https://doi.org/10.5281/zenodo.25783780}
+}
+```
+
+[Rights and attribution · 许可与署名](RIGHTS.md)

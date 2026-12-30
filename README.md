@@ -1,6 +1,8 @@
 # Clock Injection — Updating External State During Generation While Isolating the Persistent Cache
 
-**wdlpiaoyi** · Technical report and offline recount · [Licensing and attribution](RIGHTS.md)
+**wdlpiaoyi** · Technical report and offline recount · [Licensing and attribution](RIGHTS.md) · [AI contributions](#research-roles-and-ai-use)
+
+[Zenodo](https://zenodo.org/records/25783780) · [DOI 10.5281/zenodo.25783780](https://doi.org/10.5281/zenodo.25783780) · [Citation and BibTeX](SOURCES.md#bibtex)
 
 [简体中文](README.zh-CN.md) · [Technical report](REPORT.md) · [All runs in the main comparison](TABLES.md) · [Evidence guide](DATA.md) · [Related work](SOURCES.md)
 
@@ -40,4 +42,22 @@ This is a **research evidence snapshot**. It includes reduced records and a repl
 
 [Chronometric Injection](https://doi.org/10.5281/zenodo.22715818) already studies a non-token elapsed-time channel. Our emphasis is the update during generation and the boundary between a persistent write and a temporary read. See [the comparison](SOURCES.md) and [scope and rights](RIGHTS.md).
 
-AI assisted in preparing this snapshot. Semantic ratings came from models without human calibration. [MIT](LICENSE) covers the code. [CC BY 4.0](LICENSE-CONTENT.md) covers the text, original figure and eligible reduced data.
+## Research roles and AI use
+
+**wdlpiaoyi** set the research questions and constraints, requested specific controls, reviewed the findings and chose what to publish.
+
+**OpenAI Codex (GPT-6.3 Astra)** designed paired comparisons, implemented cache isolation and trainable readouts, prepared synthetic tasks, and ran local training and evaluation. It compared matched seeds, traced failures from the first changed token through the completed answers, and checked ordinary-task retention. Codex also coordinated model reviews, checked counts against saved records, wrote the offline recount, plotted the recorded data and drafted both language editions. The author supplied the model name. The study did not independently track the serving revision for every run.
+
+| AI tool | Contribution |
+|---|---|
+| GLM-5.4 | Reviewed a control design in Round 10 and was requested for anonymous semantic ratings in Round 11. |
+| MiniMax M4 | Proposed word pairs in Round 10 and was requested for anonymous semantic ratings in Round 11. |
+| DeepSeek Flash | Assisted with paired statistics in Round 10 and was requested for anonymous semantic ratings in Round 11. |
+| Gemini Neon | Drafted ordinary tasks in Round 10. |
+| Gemini Carbon Medium via AGY | Reviewed anonymized excerpts of the methods and results before publication. It did not read the full report or run the code. |
+
+Qwen3.5-0.8B and Qwen3.5-2B were the experimental models. The three Round 11 judge names identify the models requested for anonymous ratings. Their serving revisions were not independently verified. The [voting procedure](DATA.md) had no human calibration.
+
+## Licenses
+
+[MIT](LICENSE) covers the code. [CC BY 4.0](LICENSE-CONTENT.md) covers the text, original figure and eligible reduced data.

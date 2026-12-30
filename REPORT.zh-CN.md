@@ -2,7 +2,9 @@
 
 **wdlpiaoyi · 第一至十一轮技术报告**
 
-本报告使用 AI 辅助整理。部分实验依赖模型评审，未做人工标定。包内可复算统计结果，无法独立重训或重评原始答卷。
+[Zenodo](https://zenodo.org/records/25783780) · [DOI 10.5281/zenodo.25783780](https://doi.org/10.5281/zenodo.25783780) · [引用格式与 BibTeX](SOURCES.md#bibtex)
+
+实验设计、执行、分析和撰稿有 OpenAI Codex（GPT-6.3 Astra）参与，详见[研究分工与 AI 使用说明](README.zh-CN.md#研究分工与-ai-使用说明)。部分实验依赖模型评审，未做人工标定。包内可复算统计结果，无法独立重训或重评原始答卷。
 
 [English report](REPORT.md) · [完整主表](TABLES.md) · [离线复核](REPRODUCE.md) · [文献比较](SOURCES.md)
 

@@ -2,7 +2,9 @@
 
 **wdlpiaoyi · Technical report · Rounds 1–11**
 
-AI assisted in preparing this report. Parts of the study use model judgments without human calibration. This package supports a statistical recount. Independent training and regrading require additional materials.
+[Zenodo](https://zenodo.org/records/25783780) · [DOI 10.5281/zenodo.25783780](https://doi.org/10.5281/zenodo.25783780) · [Citation and BibTeX](SOURCES.md#bibtex)
+
+OpenAI Codex (GPT-6.3 Astra) contributed to experimental design, execution, analysis and writing. See [Research roles and AI use](README.md#research-roles-and-ai-use). Parts of the study use model judgments without human calibration. This package supports a statistical recount. Independent training and regrading require additional materials.
 
 [中文报告](REPORT.zh-CN.md) · [All main results](TABLES.md) · [Offline audit](REPRODUCE.md) · [Literature](SOURCES.md)
 

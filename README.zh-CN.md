@@ -1,6 +1,8 @@
 # Clock Injection｜生成中的外部状态更新与持久缓存隔离
 
-**wdlpiaoyi** · 技术报告与离线复算包 · [许可与署名](RIGHTS.md)
+**wdlpiaoyi** · 技术报告与离线复算包 · [许可与署名](RIGHTS.md) · [AI 分工](#研究分工与-ai-使用说明)
+
+[Zenodo](https://zenodo.org/records/25783780) · [DOI 10.5281/zenodo.25783780](https://doi.org/10.5281/zenodo.25783780) · [引用格式与 BibTeX](SOURCES.md#bibtex)
 
 [English](README.md) · [中文技术报告](REPORT.zh-CN.md) · [完整主表](TABLES.md) · [证据字段](DATA.md) · [先行研究](SOURCES.md)
 
@@ -40,4 +42,22 @@ python -B verify.py --tables
 
 [Chronometric Injection](https://doi.org/10.5281/zenodo.22715818) 已研究非文本的时间输入。这里重点考察生成中的变化，以及持久写入和临时读取之间的边界。详见[文献比较](SOURCES.md)和[权利说明](RIGHTS.md)。
 
-本稿使用 AI 辅助整理。实验中的语义评审由模型完成，未经人工标定。代码采用 [MIT](LICENSE)，文稿、原创图表与本项目有权授权的精简数据采用 [CC BY 4.0](LICENSE-CONTENT.md)。
+## 研究分工与 AI 使用说明
+
+**wdlpiaoyi** 提出研究问题和约束，指定关键对照，审阅结果并决定公开范围。
+
+**OpenAI Codex（GPT-6.3 Astra）** 设计配对实验，实现缓存隔离与可训练读出，准备合成任务，在本地执行训练和评测。它对比相同随机种子下的实验组，从首个发生变化的词元追踪到完整答卷，分析切换失败，并检查普通任务能力是否保留。它还协调模型评审，逐项核对留存记录，编写离线复算程序，根据实测数据绘图，起草中英文报告。模型名称由作者确认，各次运行的具体服务版本没有逐一独立核实。
+
+| AI 工具 | 参与工作 |
+|---|---|
+| GLM-5.4 | 第十轮复核对照设计，第十一轮用于匿名语义评分。 |
+| MiniMax M4 | 第十轮提供词对候选，第十一轮用于匿名语义评分。 |
+| DeepSeek Flash | 第十轮协助配对统计，第十一轮用于匿名语义评分。 |
+| Gemini Neon | 第十轮起草普通任务测试题。 |
+| Gemini Carbon Medium（经 AGY 调用） | 发表前审阅脱敏的方法与结果摘录，未审阅全文或运行代码。 |
+
+Qwen3.5-0.8B 和 Qwen3.5-2B 是实验对象。第十一轮的三个评审模型名来自调用请求，实际服务版本未经独立核实。[模型投票](DATA.md)未经人工标定。
+
+## 许可
+
+代码采用 [MIT](LICENSE)，文稿、原创图表与本项目有权授权的精简数据采用 [CC BY 4.0](LICENSE-CONTENT.md)。
