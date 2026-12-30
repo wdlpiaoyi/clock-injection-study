@@ -1,0 +1,110 @@
+{
+  "algorithm": "SHA-256",
+  "anchors": {
+    "fetch/manifest.json": "467bf2c148ca3aea36cd8e5431bca7571532b58fc981c20a5d334743fa5ef75f",
+    "release/clock-injection/examples/timed_reports.jsonl": "9e92254c4bb230f387c885a09db1496a1469e484cd31cd16a3c45dbfabaf8236",
+    "round10/reports/blocks_cohort.json": "1cabfa0088a3727033063e7b42b1b927aac97e92e60e12ce85c69d59109ff11e",
+    "round11/ACQUISITION.md": "0d214a4464bdbb717ac9a9b2ecbe3e7e988dbe07da470983b2fede3a402e375e",
+    "round11/CROSS_L.md": "50c0f1b9d58892fb85fc8bc40c9a6040abfaa92230075cf4fd0ff79fde295c1a",
+    "round11/PROSPECTIVE.md": "348640b87ae6d7b2f690276c3e685bc7bb27a412df50edd315af2db59f8d0ed5",
+    "round11/REPLAY.md": "fafd8a103e50a4dd9ce49add836491702d2b4d9e57316b2cd067aaa90ab8c2c7",
+    "round11/assignment.py": "4297e40dd06135b676b40aadaa18f161058810d30af15eea2a3bc77be324fa8d",
+    "round11/reports/J/ballots.json": "918cf26017b7fdc4aa8baa48ed066c17982e18de72ef7f11cab618ce5127eeca",
+    "round11/reports/J/commonText.json": "72cd9cc819373802d37b3d0470c9b091d94e3ae8f37e7c5bd898e54470d4a4ff",
+    "round11/reports/J/verdict.json": "1cae859aac98e81c4412dd350b0bce88f2dd795056a14cc74130f6580c95ef57",
+    "round11/reports/L/ballots.json": "9537849595aec2fcd9931e19a596aa9c6a018ba1d761f3c646c3cb01430276a9",
+    "round11/reports/L/verdict.json": "5e72bbbc7b35d74cb50c92630d9956d0173c27370f0b1ba615181679ec6ab631",
+    "round11/reports/L_cache.json": "8cc55d21a0edad9718279d727e17f040cf924344eb9c7cd5185973c9169aae97",
+    "round11/reports/after_stem.json": "49bf62e687c21fbc90e56bc3c1f5a3ebfd36f5974c78ecd4e72581b277d7b18f",
+    "round11/reports/cache.json": "220d360c211498ce29cbf0823fad0ce233336bd789437edd90916dd90c016029",
+    "round11/reports/lens_review.json": "499fd4d328ae5a1212d777d40642b5edd2ac5f6b47f55724f764e57d796dd809",
+    "round11/reports/mid/verified.json": "fe8feaf0fa931f5af5def1b052ed5e90121cd3d653c012b7fec1e22d3cda667c",
+    "round11/reports/stem.json": "d39535fcc098483ab47023c171bb8042687de9bd7b5fe337b26800ea4d495c6e",
+    "round11/reports/transfer/outcomes.json": "bbaee36e3ed0a1ef091a00731a73946cdd9fb9edccde8e26b5e9679a974bceda",
+    "round11/reports/word_results.json": "425c4949c23d69dcbb5fdde2c4a9744b82c10c7323749a782dd0b423a68c241a",
+    "round2/analysis/cache_invariants.csv": "a324fc7e21ba9427e2e5f36a1a1bc25ddd8c6b418bede5aefa13d9e8395202c4",
+    "round2/runs/2/checks.jsonl": "f29c5ccf11a11ad1a2e8314a85fc343320d50c442d7c6b8a2702d53b590b8589",
+    "round3/held/paired.jsonl": "a7388102c89b69bae416e18898f98cebe14da1d534b89b7573356416e73bfd1f",
+    "round4/runs/air/free.jsonl": "200e94603bfa14a15f1e9494491ac67f871fe5496398126c35a341d8c5de0136",
+    "round5/analysis/review.json": "b834625e66d6cd461651f57f268b3f6234ca92d71db80aab59cc667fbe73aded",
+    "round5/runs/song08/run.json": "6b11747908bbe63f2a57c846044f68dc29c0b1430fea4b5ddd4fd2ff06e6a0c1",
+    "round6/reports/mainPair/stability.json": "ac19ba3ec982640e046deecc8c1bfdbdd173c25fb829475e23e91ac5e58c7ec3",
+    "round7/query.py": "13d6c61c3c17f0a7c03a0f81e5bc8a3ed87de358e1cddaa3687ba279caf14ab7",
+    "round7/reports/fourth/samePrefix.json": "8092ed69626142ef2adebadc71896b5e12e877809ede3f79c3e4c4c6dc40d9aa",
+    "round8/reports/course.json": "274e27bdd92a669f8e43bf384c57b1b53ff083a603ffba0e176cfe0ff3e508f1",
+    "round9/reports/H/scores.json": "a971c47462388c5f4eaa3edd6f2f97b82a0d2d03f29d0fdec03052c2f773cb90",
+    "runs/08/checkpoint_pause.jsonl": "5feac222a59e0029d1b8a7ffd0276f6b83e8e7f15842796931d1bdebd3d8737a",
+    "runs/08/checkpoint_spread.jsonl": "a90e354d3eb4a2a2de059e2c4c37be9aa851cabb194cabcc5f453a2beb913403",
+    "runs/2/checkpoint_pause.jsonl": "6c75629635e657b14c4f82e996b843e34d1890a9254068ec7947ead38d3f210d",
+    "runs/2/checkpoint_spread.jsonl": "9c656e025a08e4c66e80a61231ebb2c0bc40a76a62c7f5645b0e77726e1efb11"
+  },
+  "archives": {
+    "10": "8c04ce3b720246d40feeb7484f69c06df1a8ff433910385581d3631b039c8cd8",
+    "11": "9f2ff43647f9f1fb03f37ed4041ec7705961c8f8a06f60bcee2e78aa76cc990d",
+    "3": "8c195813d705c682d673b10b4d6ec9c96e0ec12f0b4d4a334e31de304e623d22",
+    "4": "15742f7738072aa21726c3156930a639bba23f7564fb08cde892bf00fcb825b2",
+    "5": "5c7dd7829507e7b78f83b86d38e09f9696c274544716f538a2902c3367edb043",
+    "6": "a029a2f1dfa82090a2b87ec12a9cd6f2baf37a9f570f71beb9187df020fbfdc7",
+    "7": "daff5b0f1a013980147343d11c34622df2712eb0c86049e1ba9387b1cf66dc3d",
+    "8": "4a7208a56acf8c0f47de2cf8d298bea465db8497b6412e8a0f728b361d33bda6",
+    "9": "028c74066e976aff71cd51cab70b06a292f9bfca67cc1cf5791acaf738f067a9"
+  },
+  "groups": {
+    "01-clock": {
+      "files": 7,
+      "sha256": "b38499c73a8d1b0956933a67af1875f203302608802bbb7cca3e5a768c11bfd2"
+    },
+    "02-binding": {
+      "files": 7,
+      "sha256": "da6aa6ffad058caf3e16f20b2a82b67984f1b7fb20f5e0c6c431df8d74fd1494"
+    },
+    "03-brief": {
+      "files": 3,
+      "sha256": "2c2a220bff0a238dc9199c878851225d99b2d7da9237ce3d66971afad0c1ada8"
+    },
+    "04-05-songs": {
+      "files": 29,
+      "sha256": "160398b6c06b174d29cec76927e0fb76726094cc04400c4ddbfbb6ad3774addc"
+    },
+    "06-compose": {
+      "files": 2,
+      "sha256": "1855b540e5ab252aa6a24bfb6a3a9c6e856e7d347cb99a3d73fdc123cd08609e"
+    },
+    "07-08-start": {
+      "files": 327,
+      "sha256": "59c1ef02bd4485a706c6d161ba6a6f9311f94be7f684c1f4e41dccd9515ed7e0"
+    },
+    "09-transfer": {
+      "files": 56,
+      "sha256": "5484e47d222c4688fc4563429aed20cb9b929411ef7a45d37f331ac30faa9faf"
+    },
+    "10-order": {
+      "files": 18,
+      "sha256": "74eecabfc222be734151b3e4ebff4508a5c41327df2084a274b19429e6510c24"
+    },
+    "11-J": {
+      "files": 2888,
+      "sha256": "e5b28526e7861d89da2fd21bc8d555277544380301111bf7c16f8342dbff471b"
+    },
+    "11-L": {
+      "files": 1874,
+      "sha256": "52d0392fd020fc6477b92895351c72e40c59b0a104ebf77695ab4e284b1eb298"
+    },
+    "11-cache": {
+      "files": 44,
+      "sha256": "50ce471a41b4aa5c68709e8f21198af8f0f908d9f85e8dbbc5696a76159ae9ea"
+    },
+    "11-position": {
+      "files": 696,
+      "sha256": "b1b5f256a378ad0a30a8c528feb353381bf1e9202d15fe6f63c8d39e0b4c25a2"
+    },
+    "11-training": {
+      "files": 235,
+      "sha256": "bb4a5ab2e9c6638fade8e02d5c758d7e17df2cf97b2400140b998c9a4f02aa1a"
+    },
+    "models": {
+      "files": 2,
+      "sha256": "df892090602716f805c899875abbf97c4c9865a335de4845028f35706ee69f92"
+    }
+  }
+}
